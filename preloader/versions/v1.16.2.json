@@ -1,10 +1,10 @@
 {
   "package": "preloader",
   "version": "v1.16.2",
-  "built_at": "2026-11-17T15:12:03Z",
+  "built_at": "2026-11-22T17:38:38Z",
   "xmake_version": "3.1.2",
   "toolchain": "msvc",
-  "vs_toolset": "14.51.36231",
+  "vs_toolset": "14.52.37025",
   "revision": 5,
   "configs": {
     "target_type": "client"
@@ -14,15 +14,15 @@
     "clang-cl"
   ],
   "compiled_with": "msvc",
-  "produced_for": "levilamina@26.60.8",
+  "produced_for": "levilamina@26.60.9",
   "entries": {
     "default": {
       "package": "preloader",
       "version": "v1.16.2",
-      "built_at": "2026-11-17T15:12:03Z",
+      "built_at": "2026-11-22T17:38:38Z",
       "xmake_version": "3.1.2",
       "toolchain": "msvc",
-      "vs_toolset": "14.51.36231",
+      "vs_toolset": "14.52.37025",
       "revision": 5,
       "configs": {
         "target_type": "client"
@@ -32,19 +32,19 @@
         "clang-cl"
       ],
       "compiled_with": "msvc",
-      "produced_for": "levilamina@26.60.8",
+      "produced_for": "levilamina@26.60.9",
       "artifacts": [
         {
           "package": "preloader",
           "version": "v1.16.2",
           "buildhash": "eb3bd4602e864f98b2d7077a22cca552",
           "key": "windows-x64-vc-eb3bd4602e864f98b2d7077a22cca552",
-          "toolset": "14.51.36231",
+          "toolset": "14.52.37025",
           "release": "preloader_0",
-          "asset": "preloader-eb3bd4602e864f98b2d7077a22cca552.7z",
-          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/preloader_0/preloader-eb3bd4602e864f98b2d7077a22cca552.7z",
-          "sha256": "d64f31918130579edb55ff1cd99198e01c952194c9497c3da9039b9b9d5ac3cc",
-          "size": 3078303,
+          "asset": "preloader-eb3bd4602e864f98b2d7077a22cca552-vc1452.7z",
+          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/preloader_0/preloader-eb3bd4602e864f98b2d7077a22cca552-vc1452.7z",
+          "sha256": "86e54921b843aca97426e039202c9318c0c44243180e09bacec9a5bd6a2fb016",
+          "size": 3078317,
           "container": "7z",
           "aliases": [
             {
@@ -52,14 +52,14 @@
               "toolchain": "msvc",
               "buildhash": "70b6b6539fd840959a98b9b0ebbc92fb",
               "key": "windows-x64-vc-70b6b6539fd840959a98b9b0ebbc92fb",
-              "toolset": "14.51.36231"
+              "toolset": "14.52.37025"
             },
             {
               "id": "clang-cl",
               "toolchain": "clang-cl",
               "buildhash": "e7ad469d089e4781af7219c826eee86a",
               "key": "windows-x64-vc-e7ad469d089e4781af7219c826eee86a",
-              "toolset": "14.51.36231"
+              "toolset": "14.52.37025"
             }
           ]
         }

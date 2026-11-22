@@ -1,0 +1,157 @@
+{
+  "plugin": "ll",
+  "package": "levilamina",
+  "version": "26.60.9",
+  "entry": "server",
+  "configs": {
+    "target_type": "server"
+  },
+  "revision": 5,
+  "upstream_commit": "922ff2e83cd3bccae56970d325cc3669344d8117",
+  "xmake_version": "3.1.2",
+  "toolchain": "msvc",
+  "upstream_toolchain": "clang-cl",
+  "alias_profiles": [
+    "msvc",
+    "clang-cl"
+  ],
+  "vs_toolset": "14.52.37025",
+  "recipe_commits": {
+    "levimc-repo": "e409c2cb27c0911d3b154cec245f0847c416d058",
+    "oeotyan-repo": "f582a823b89d34c27daa51083c42023ee7cd0125",
+    "xmake-repo": "635956946b104aa1108d43267dd8878e13d3891a"
+  },
+  "platform": {
+    "plat": "windows",
+    "arch": "x64",
+    "mode": "release"
+  },
+  "built_at": "2026-11-22T17:40:33Z",
+  "compiled_with": "clang-cl",
+  "entries": {
+    "client": {
+      "plugin": "ll",
+      "package": "levilamina",
+      "version": "26.60.9",
+      "entry": "client",
+      "configs": {
+        "target_type": "client"
+      },
+      "revision": 5,
+      "upstream_commit": "922ff2e83cd3bccae56970d325cc3669344d8117",
+      "xmake_version": "3.1.2",
+      "toolchain": "msvc",
+      "upstream_toolchain": "clang-cl",
+      "alias_profiles": [
+        "msvc",
+        "clang-cl"
+      ],
+      "vs_toolset": "14.52.37025",
+      "recipe_commits": {
+        "levimc-repo": "e409c2cb27c0911d3b154cec245f0847c416d058",
+        "oeotyan-repo": "f582a823b89d34c27daa51083c42023ee7cd0125",
+        "xmake-repo": "635956946b104aa1108d43267dd8878e13d3891a"
+      },
+      "platform": {
+        "plat": "windows",
+        "arch": "x64",
+        "mode": "release"
+      },
+      "built_at": "2026-11-22T17:38:38Z",
+      "artifacts": [
+        {
+          "package": "levilamina",
+          "version": "26.60.9",
+          "buildhash": "1a4c305043694d57b2daa7573eba2a4f",
+          "key": "windows-x64-vc-1a4c305043694d57b2daa7573eba2a4f",
+          "toolset": "14.52.37025",
+          "release": "levilamina_0",
+          "asset": "levilamina-1a4c305043694d57b2daa7573eba2a4f-vc1452.7z",
+          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/levilamina_0/levilamina-1a4c305043694d57b2daa7573eba2a4f-vc1452.7z",
+          "sha256": "5b9f840bb0ae3383d9cff96cada21e6e8c560a1372b0f694595e7bf9ecd00a94",
+          "size": 13011855,
+          "container": "7z",
+          "aliases": [
+            {
+              "id": "msvc",
+              "toolchain": "msvc",
+              "buildhash": "3f749fe7c2984123a408dc658ff11e17",
+              "key": "windows-x64-vc-3f749fe7c2984123a408dc658ff11e17",
+              "toolset": "14.52.37025"
+            },
+            {
+              "id": "clang-cl",
+              "toolchain": "clang-cl",
+              "buildhash": "5dc5b0d1331346e8b26670ed94b60942",
+              "key": "windows-x64-vc-5dc5b0d1331346e8b26670ed94b60942",
+              "toolset": "14.52.37025"
+            }
+          ]
+        }
+      ],
+      "compiled_with": "clang-cl"
+    },
+    "server": {
+      "plugin": "ll",
+      "package": "levilamina",
+      "version": "26.60.9",
+      "entry": "server",
+      "configs": {
+        "target_type": "server"
+      },
+      "revision": 5,
+      "upstream_commit": "922ff2e83cd3bccae56970d325cc3669344d8117",
+      "xmake_version": "3.1.2",
+      "toolchain": "msvc",
+      "upstream_toolchain": "clang-cl",
+      "alias_profiles": [
+        "msvc",
+        "clang-cl"
+      ],
+      "vs_toolset": "14.52.37025",
+      "recipe_commits": {
+        "levimc-repo": "e409c2cb27c0911d3b154cec245f0847c416d058",
+        "oeotyan-repo": "f582a823b89d34c27daa51083c42023ee7cd0125",
+        "xmake-repo": "635956946b104aa1108d43267dd8878e13d3891a"
+      },
+      "platform": {
+        "plat": "windows",
+        "arch": "x64",
+        "mode": "release"
+      },
+      "built_at": "2026-11-22T17:40:33Z",
+      "artifacts": [
+        {
+          "package": "levilamina",
+          "version": "26.60.9",
+          "buildhash": "a5aafd8f5f0f4ada85984f66c4538f89",
+          "key": "windows-x64-vc-a5aafd8f5f0f4ada85984f66c4538f89",
+          "toolset": "14.52.37025",
+          "release": "levilamina_0",
+          "asset": "levilamina-a5aafd8f5f0f4ada85984f66c4538f89-vc1452.7z",
+          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/levilamina_0/levilamina-a5aafd8f5f0f4ada85984f66c4538f89-vc1452.7z",
+          "sha256": "1b7f5b61a97e21243f6e59cca8e81bed3783c7f10fbc0cca5f649efdd8cc6208",
+          "size": 12329127,
+          "container": "7z",
+          "aliases": [
+            {
+              "id": "msvc",
+              "toolchain": "msvc",
+              "buildhash": "9c51055efa1c4bf6a58fe6ac363c036d",
+              "key": "windows-x64-vc-9c51055efa1c4bf6a58fe6ac363c036d",
+              "toolset": "14.52.37025"
+            },
+            {
+              "id": "clang-cl",
+              "toolchain": "clang-cl",
+              "buildhash": "6b318f6d41c74328818704a95c6a13bc",
+              "key": "windows-x64-vc-6b318f6d41c74328818704a95c6a13bc",
+              "toolset": "14.52.37025"
+            }
+          ]
+        }
+      ],
+      "compiled_with": "clang-cl"
+    }
+  }
+}

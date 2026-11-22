@@ -1,10 +1,10 @@
 {
   "package": "mimalloc",
   "version": "v3.5.3",
-  "built_at": "2026-11-17T15:12:03Z",
+  "built_at": "2026-11-22T17:38:38Z",
   "xmake_version": "3.1.2",
   "toolchain": "msvc",
-  "vs_toolset": "14.51.36231",
+  "vs_toolset": "14.52.37025",
   "revision": 5,
   "configs": {
     "target_type": "client"
@@ -14,15 +14,15 @@
     "clang-cl"
   ],
   "compiled_with": "msvc",
-  "produced_for": "levilamina@26.60.8",
+  "produced_for": "levilamina@26.60.9",
   "entries": {
     "default": {
       "package": "mimalloc",
       "version": "v3.5.3",
-      "built_at": "2026-11-17T15:12:03Z",
+      "built_at": "2026-11-22T17:38:38Z",
       "xmake_version": "3.1.2",
       "toolchain": "msvc",
-      "vs_toolset": "14.51.36231",
+      "vs_toolset": "14.52.37025",
       "revision": 5,
       "configs": {
         "target_type": "client"
@@ -32,19 +32,19 @@
         "clang-cl"
       ],
       "compiled_with": "msvc",
-      "produced_for": "levilamina@26.60.8",
+      "produced_for": "levilamina@26.60.9",
       "artifacts": [
         {
           "package": "mimalloc",
           "version": "v3.5.3",
           "buildhash": "46ec54dd8e614c4a95aa6309002acd20",
           "key": "windows-x64-vc-46ec54dd8e614c4a95aa6309002acd20",
-          "toolset": "14.51.36231",
+          "toolset": "14.52.37025",
           "release": "mimalloc_0",
-          "asset": "mimalloc-46ec54dd8e614c4a95aa6309002acd20-vc1451.7z",
-          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/mimalloc_0/mimalloc-46ec54dd8e614c4a95aa6309002acd20-vc1451.7z",
-          "sha256": "dedcdc72a812356e07d66043add7ed8496223318a96001907f174bb5c9005b12",
-          "size": 215373,
+          "asset": "mimalloc-46ec54dd8e614c4a95aa6309002acd20-vc1452.7z",
+          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/mimalloc_0/mimalloc-46ec54dd8e614c4a95aa6309002acd20-vc1452.7z",
+          "sha256": "53a70f056c1fb7fbe36bb5131aa407938ed9174138cbae4f7de5e1e0487ec6ec",
+          "size": 215371,
           "container": "7z",
           "aliases": [
             {
@@ -52,14 +52,14 @@
               "toolchain": "msvc",
               "buildhash": "9cc0cfcf128746e59514633d1beea500",
               "key": "windows-x64-vc-9cc0cfcf128746e59514633d1beea500",
-              "toolset": "14.51.36231"
+              "toolset": "14.52.37025"
             },
             {
               "id": "clang-cl",
               "toolchain": "clang-cl",
               "buildhash": "e2099b3f3dcd4e0aafc98275cae83fbe",
               "key": "windows-x64-vc-e2099b3f3dcd4e0aafc98275cae83fbe",
-              "toolset": "14.51.36231"
+              "toolset": "14.52.37025"
             }
           ]
         }
