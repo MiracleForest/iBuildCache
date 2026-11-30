@@ -1,7 +1,7 @@
 {
   "package": "libcurl",
   "version": "8.21.0",
-  "built_at": "2026-11-28T22:29:40Z",
+  "built_at": "2026-11-30T17:43:44Z",
   "xmake_version": "3.1.2",
   "toolchain": "msvc",
   "vs_toolset": "14.52.37025",
@@ -14,12 +14,12 @@
     "clang-cl"
   ],
   "compiled_with": "msvc",
-  "produced_for": "levilamina@26.60.10",
+  "produced_for": "levilamina@26.60.11",
   "entries": {
     "default": {
       "package": "libcurl",
       "version": "8.21.0",
-      "built_at": "2026-11-28T22:29:40Z",
+      "built_at": "2026-11-30T17:43:44Z",
       "xmake_version": "3.1.2",
       "toolchain": "msvc",
       "vs_toolset": "14.52.37025",
@@ -32,7 +32,7 @@
         "clang-cl"
       ],
       "compiled_with": "msvc",
-      "produced_for": "levilamina@26.60.10",
+      "produced_for": "levilamina@26.60.11",
       "artifacts": [
         {
           "package": "libcurl",
