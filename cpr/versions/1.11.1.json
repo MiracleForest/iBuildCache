@@ -1,8 +1,8 @@
 {
   "package": "cpr",
   "version": "1.11.1",
-  "built_at": "2026-11-30T17:43:44Z",
-  "xmake_version": "3.1.2",
+  "built_at": "2026-12-04T06:39:42Z",
+  "xmake_version": "3.1.3",
   "toolchain": "msvc",
   "vs_toolset": "14.52.37025",
   "revision": 5,
@@ -14,13 +14,13 @@
     "clang-cl"
   ],
   "compiled_with": "msvc",
-  "produced_for": "levilamina@26.60.11",
+  "produced_for": "levilamina@26.60.13",
   "entries": {
     "default": {
       "package": "cpr",
       "version": "1.11.1",
-      "built_at": "2026-11-30T17:43:44Z",
-      "xmake_version": "3.1.2",
+      "built_at": "2026-12-04T06:39:42Z",
+      "xmake_version": "3.1.3",
       "toolchain": "msvc",
       "vs_toolset": "14.52.37025",
       "revision": 5,
@@ -32,7 +32,7 @@
         "clang-cl"
       ],
       "compiled_with": "msvc",
-      "produced_for": "levilamina@26.60.11",
+      "produced_for": "levilamina@26.60.13",
       "artifacts": [
         {
           "package": "cpr",
