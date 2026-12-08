@@ -1,0 +1,82 @@
+{
+  "plugin": "moredimensions",
+  "package": "more-dimensions",
+  "version": "0.16.0",
+  "entry": "default",
+  "configs": {},
+  "revision": 5,
+  "upstream_commit": "8c7d6ba14449f825939ee5d9abcdcc0a56667cb2",
+  "xmake_version": "3.1.3",
+  "toolchain": "msvc",
+  "upstream_toolchain": "msvc",
+  "alias_profiles": [
+    "msvc"
+  ],
+  "vs_toolset": "14.52.37025",
+  "recipe_commits": {
+    "levimc-repo": "0a80a1c7d628d993c4dbae85a94a6c1957265ab2",
+    "oeotyan-repo": "f582a823b89d34c27daa51083c42023ee7cd0125",
+    "xmake-repo": "cc4c13d153a611e1dbdc280ab656691e2867df96"
+  },
+  "platform": {
+    "plat": "windows",
+    "arch": "x64",
+    "mode": "release"
+  },
+  "built_at": "2026-12-08T01:09:50Z",
+  "compiled_with": "msvc",
+  "entries": {
+    "default": {
+      "plugin": "moredimensions",
+      "package": "more-dimensions",
+      "version": "0.16.0",
+      "entry": "default",
+      "configs": {},
+      "revision": 5,
+      "upstream_commit": "8c7d6ba14449f825939ee5d9abcdcc0a56667cb2",
+      "xmake_version": "3.1.3",
+      "toolchain": "msvc",
+      "upstream_toolchain": "msvc",
+      "alias_profiles": [
+        "msvc"
+      ],
+      "vs_toolset": "14.52.37025",
+      "recipe_commits": {
+        "levimc-repo": "0a80a1c7d628d993c4dbae85a94a6c1957265ab2",
+        "oeotyan-repo": "f582a823b89d34c27daa51083c42023ee7cd0125",
+        "xmake-repo": "cc4c13d153a611e1dbdc280ab656691e2867df96"
+      },
+      "platform": {
+        "plat": "windows",
+        "arch": "x64",
+        "mode": "release"
+      },
+      "built_at": "2026-12-08T01:09:50Z",
+      "artifacts": [
+        {
+          "package": "more-dimensions",
+          "version": "0.16.0",
+          "buildhash": "ab90eb0e7117444dabbc3eee52fae83e",
+          "key": "windows-x64-vc-ab90eb0e7117444dabbc3eee52fae83e",
+          "toolset": "14.52.37025",
+          "release": "more-dimensions_0",
+          "asset": "more-dimensions-ab90eb0e7117444dabbc3eee52fae83e-vc1452.7z",
+          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/more-dimensions_0/more-dimensions-ab90eb0e7117444dabbc3eee52fae83e-vc1452.7z",
+          "sha256": "70d9a7515a7ad225945bc50dbd14608d6d0c65f67ffc33b8d0ba35440920ad53",
+          "size": 5363209,
+          "container": "7z",
+          "aliases": [
+            {
+              "id": "msvc",
+              "toolchain": "msvc",
+              "buildhash": "0aa5db1a14b8405f829bbc7fea01a838",
+              "key": "windows-x64-vc-0aa5db1a14b8405f829bbc7fea01a838",
+              "toolset": "14.52.37025"
+            }
+          ]
+        }
+      ],
+      "compiled_with": "msvc"
+    }
+  }
+}

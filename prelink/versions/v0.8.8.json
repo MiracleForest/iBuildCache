@@ -1,7 +1,7 @@
 {
   "package": "prelink",
   "version": "v0.8.8",
-  "built_at": "2026-12-04T06:39:42Z",
+  "built_at": "2026-12-08T01:02:58Z",
   "xmake_version": "3.1.3",
   "toolchain": "msvc",
   "vs_toolset": "14.52.37025",
@@ -14,12 +14,12 @@
     "clang-cl"
   ],
   "compiled_with": "msvc",
-  "produced_for": "levilamina@26.60.13",
+  "produced_for": "levilamina@26.60.14",
   "entries": {
     "default": {
       "package": "prelink",
       "version": "v0.8.8",
-      "built_at": "2026-12-04T06:39:42Z",
+      "built_at": "2026-12-08T01:02:58Z",
       "xmake_version": "3.1.3",
       "toolchain": "msvc",
       "vs_toolset": "14.52.37025",
@@ -32,36 +32,21 @@
         "clang-cl"
       ],
       "compiled_with": "msvc",
-      "produced_for": "levilamina@26.60.13",
+      "produced_for": "levilamina@26.60.14",
       "artifacts": [
         {
           "package": "prelink",
           "version": "v0.8.8",
-          "buildhash": "aa6988194f484f41a283d8f8c5dfea72",
-          "key": "windows-x64-vc-aa6988194f484f41a283d8f8c5dfea72",
+          "buildhash": "7c87bfbef7304218bfb1cb2e35c2fbbc",
+          "key": "windows-x64-vc-7c87bfbef7304218bfb1cb2e35c2fbbc",
           "toolset": "14.52.37025",
           "release": "prelink_0",
-          "asset": "prelink-aa6988194f484f41a283d8f8c5dfea72-vc1452.7z",
-          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/prelink_0/prelink-aa6988194f484f41a283d8f8c5dfea72-vc1452.7z",
-          "sha256": "27981ad484130a23f7cfb1f3d2b6c63cb3e9e152210311d311c601938553c12f",
-          "size": 4301615,
+          "asset": "prelink-7c87bfbef7304218bfb1cb2e35c2fbbc-vc1452.7z",
+          "url": "https://github.com/MiracleForest/iBuildCache/releases/download/prelink_0/prelink-7c87bfbef7304218bfb1cb2e35c2fbbc-vc1452.7z",
+          "sha256": "1ac40ad512a5062c61a3fb28251b5e2bcb9183e17cee1ca778b15a123c77ed24",
+          "size": 4301435,
           "container": "7z",
-          "aliases": [
-            {
-              "id": "msvc",
-              "toolchain": "msvc",
-              "buildhash": "99c1dcce4963401ab7480150b40057c0",
-              "key": "windows-x64-vc-99c1dcce4963401ab7480150b40057c0",
-              "toolset": "14.52.37025"
-            },
-            {
-              "id": "clang-cl",
-              "toolchain": "clang-cl",
-              "buildhash": "016d4eca850f4c46831153d6f93c5931",
-              "key": "windows-x64-vc-016d4eca850f4c46831153d6f93c5931",
-              "toolset": "14.52.37025"
-            }
-          ]
+          "aliases": []
         }
       ]
     }
